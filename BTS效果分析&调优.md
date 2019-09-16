@@ -1,1 +1,1 @@
-[home](https://github.com/yangshiquan/GLMP/wiki)
+[Home](https://github.com/yangshiquan/GLMP/wiki)
