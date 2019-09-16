@@ -1,1 +1,1 @@
-a
+Homepage of GLMP wiki! Enjoy!
