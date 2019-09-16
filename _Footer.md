@@ -11,4 +11,4 @@
 | 单元格  | 单元格 |
 | 单元格  | 单元格 |
 
-![image](/home/shiquan/Desktop/test)
+![image](images/test.png)
