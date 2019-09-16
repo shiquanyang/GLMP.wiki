@@ -8,6 +8,7 @@
 
 ## Solutions
 
-[BTS效果分析&调优](https://github.com/yangshiquan/GLMP/wiki/BTS效果分析&调优)
+## BTS results&analysises&fine-tune
+[BTS](https://github.com/yangshiquan/GLMP/wiki/BTS效果分析&调优)
 
 ![image](images/test.png)
