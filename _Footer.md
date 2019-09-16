@@ -1,1 +1,1 @@
-Homepage of GLMP wiki! Enjoy!
+Homepage! Enjoy! 😘
