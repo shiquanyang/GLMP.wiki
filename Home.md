@@ -1,15 +1,12 @@
 ## Background
 #### Problems
+* Problem1
+* Problem2
 #### Goal
+* Goal1
+* Goal2
 
-## 技术方案
-
-***
-
-|  --  | --  |
-|  ----  | ----  |
-| 单元格  | 单元格 |
-| 单元格  | 单元格 |
+## Solutions
 
 [BTS效果分析&调优](https://github.com/yangshiquan/GLMP/wiki/BTS效果分析&调优)
 
