@@ -8,5 +8,9 @@
 
 ## :smiley:Solutions
 
+## :smile:TaskDecomposition
+
+## :smiley:TimePlan
+
 ## :kissing_heart:BTS results&analyze&fine-tune
-[BTS](https://github.com/yangshiquan/GLMP/wiki/BTS效果分析&调优)
+[GraphGRU BTS](https://github.com/yangshiquan/GLMP/wiki/BTS效果分析&调优)
