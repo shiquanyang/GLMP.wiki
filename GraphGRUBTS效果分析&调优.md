@@ -4,7 +4,7 @@
 
 |ID|Date|Machine|ExperiementStrategy|Remarks|
 |------|------|------|------|------|
-|0|2019-09-19-06pm ~ ?|10.100.228.85|FirstVersionGraphGRU, GraphGRU:{input_dim=128, hidden=128, edge_types=50, recurrent_size=4, MAX_DEPENDENCIES_PER_NODE=3}, GLMP:{input_dim=128, hidden=128, lr=0.001, layer=3, dropout=0.2, batch_size=64}|All the same with the baseline GLMP except the GRU in the Encoder, the two core differences lies in: 1.additional input informations(deps, deps_type, cell_mask), 2.core computation logic in GRU cell. Note that, recurrent_size include "PRE and NEXT".|
+|0|2019-09-19-06pm ~ ?|10.100.228.85|FirstVersionGraphGRU, "GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, "recurrent_size":4, "MAX_DEPENDENCIES_PER_NODE":3}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64}|All the same with the baseline GLMP except the GRU in the Encoder, the two core differences lies in: 1.additional input informations(deps, deps_type, cell_mask), 2.core computation logic in GRU cell. Note that, recurrent_size include "PRE and NEXT".|
 
 ## ExperimentResults
 
