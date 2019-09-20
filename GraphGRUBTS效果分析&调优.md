@@ -1,19 +1,20 @@
 [Home](https://github.com/yangshiquan/GLMP/wiki)
 
-## ExperimentRecords
+## 🥇ExperimentRecords
 
 |ID|Date|Machine|ExperiementStrategy|Remarks|
 |------|------|------|------|------|
 |0|2019-09-19-06pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, "recurrent_size":4, "MAX_DEPENDENCIES_PER_NODE":3}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64}|Virgin Run of GraphGRU. All the same with the baseline GLMP except the GRU in the Encoder, the two core differences lies in: 1.additional input informations(deps, deps_type, cell_mask), 2.core computation logic in GRU cell. Note that, recurrent_size include "PRE and NEXT".|
 
-## ExperimentResults
+## 👍ExperimentResults
 
 |ID|ENT-F1|BLEU|Remarks|
 |------|------|------|------|
 |0|?|?||
 
-## DataAnalysises&Conclusions
+## 💯DataAnalysises&Conclusions
 * Avg dependencies per node:
+
 |Dataset|# of dependencies per node|
 |------|------|
 |KVR-Train|0.88|
