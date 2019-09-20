@@ -11,3 +11,11 @@
 |ID|ENT-F1|BLEU|Remarks|
 |------|------|------|------|
 |0|?|?||
+
+## DataAnalysises&Conclusions
+* Avg dependencies per node:
+|Dataset|# of dependencies per node|
+|------|------|
+|KVR-Train|0.88|
+|KVR-Dev|0.88|
+|KVR-Test|0.87|
