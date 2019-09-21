@@ -13,7 +13,7 @@
 |0|50.02(64.86/48.30/43.30)|10.89 |52.45(69.25/52.13/43.05) |9.84 | |
 
 ## 💯DataAnalysises&Conclusions
-* Avg dependencies per node:
+* Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
 
 |Dataset|# of dependencies per node|
 |------|------|
