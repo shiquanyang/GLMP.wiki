@@ -8,9 +8,9 @@
 
 ## 👍ExperimentResults
 
-|ID|ENT-F1|BLEU|Remarks|
-|------|------|------|------|
-|0|?|?||
+|ID|DEV:ENT-F1|DEV:BLEU|TEST:ENT-F1|TEST:BLEU|Remarks|
+|------|------|------|------|------|------|
+|0|50.02(64.86/48.30/43.30)|10.89 |52.45(69.25/52.13/43.05) |9.84 | |
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node:
