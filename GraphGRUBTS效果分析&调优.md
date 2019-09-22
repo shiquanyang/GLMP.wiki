@@ -8,6 +8,7 @@
 |1|2019-09-21-01pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, "recurrent_size":4, "MAX_DEPENDENCIES_PER_NODE":3, "dep_direction":"head->dependent"}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎Second run of GraphGRU, settings are the same with ID-0🍎|
 |2|2019-09-21-02:30pm ~ 2019-09-22-08pm|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, "recurrent_size":4, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎Change dependency direction from dependent to head🍎|
 |3|2019-09-22-04:30pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, "recurrent_size":4, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎dependent to head second run🍎|
+|4|2019-09-22-10:50pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":6🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎recurrent_size change from 4 to 6🍎|
 
 ## 👍ExperimentResults
 
@@ -17,6 +18,7 @@
 |1|50.34(68.11/50.17/41.27)|10.73 |54.21(72.43/55.15/43.16)|11.27 | |
 |2|48.72(64.50/47.82/41.04)|10.43 |53.94(69.79/55.14/44.11) |12.37 | |
 |3|| | | | |
+|4|| | | | |
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
