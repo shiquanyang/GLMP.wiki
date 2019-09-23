@@ -10,7 +10,8 @@
 |3|2019-09-22-04:30pm ~ 2019-09-23-11:00am|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, "recurrent_size":4, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎dependent to head second run🍎|
 |4|2019-09-23-04pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":6🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎recurrent_size change from 4 to 6🍎|
 |5|2019-09-23-04pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎recurrent_size change from 4 to 8🍎|
-|6|2019-09-23-07pm ~ ?|10.100.228.170|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"head->dependent"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎Adjust core computation logic: from sharing kernels to edge-type kernles🍎|
+|6|2019-09-23-07pm ~ ?|10.100.228.170|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"head->dependent"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎Adjust core computation logic: from sharing kernels to edge-type kernles🍎|
+|7|2019-09-23-07pm ~ ?|10.100.144.60|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"head->dependent"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎Adjust core computation logic: from sharing kernels to edge-type kernles🍎|
 
 ## 👍ExperimentResults
 
@@ -23,7 +24,7 @@
 |4|| | | | |
 |5|| | | | |
 |6|| | | | |
-
+|7|| | | | |
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
