@@ -21,6 +21,7 @@
 |14|2019-09-25-09pm ~ ?|10.100.144.30|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"head->dependent"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎The same with ID-13🍎|
 |15|2019-09-25-09pm ~ ?|10.100.144.71|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎reverse arc🍎|
 |16|2019-09-25-09pm ~ ?|10.100.144.88|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎The same with ID-15🍎|
+|17|2019-09-25-09pm ~ ?|10.100.228.170|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":6🍎, "MAX_DEPENDENCIES_PER_NODE":5, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎reverse_graph, maxdeps=5, batch_size=32, edge-wise kernel, fix bug🍎|
 
 ## 👍ExperimentResults
 
@@ -43,6 +44,7 @@
 |14|| | | | |
 |15|| | | | |
 |16|| | | | |
+|17|| | | | |
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
