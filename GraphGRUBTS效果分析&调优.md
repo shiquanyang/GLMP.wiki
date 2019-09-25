@@ -8,8 +8,8 @@
 |1|2019-09-21-01pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, "recurrent_size":4, "MAX_DEPENDENCIES_PER_NODE":3, "dep_direction":"head->dependent"}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎Second run of GraphGRU, settings are the same with ID-0🍎|
 |2|2019-09-21-02:30pm ~ 2019-09-22-08pm|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, "recurrent_size":4, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎Change dependency direction from dependent to head🍎|
 |3|2019-09-22-04:30pm ~ 2019-09-23-11:00am|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, "recurrent_size":4, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎dependent to head second run🍎|
-|4|2019-09-23-04pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":6🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎recurrent_size change from 4 to 6🍎|
-|5|2019-09-23-04pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎recurrent_size change from 4 to 8🍎|
+|4|2019-09-23-04pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":6🍎, "MAX_DEPENDENCIES_PER_NODE":5, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎recurrent_size change from 4 to 6🍎|
+|5|2019-09-23-04pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, "batch_size":64, "early_stop":"ENTF1"}| 🍎recurrent_size change from 4 to 8🍎|
 |6|2019-09-23-07pm ~ ?|10.100.228.170|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"head->dependent"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎Adjust core computation logic: from sharing kernels to edge-type kernles🍎|
 |7|2019-09-23-07pm ~ ?|10.100.144.60|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"head->dependent"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎Adjust core computation logic: from sharing kernels to edge-type kernles🍎|
 |8|2019-09-23-07pm ~ ?|10.100.144.30|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"head->dependent"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎Adjust core computation logic: from sharing kernels to edge-type kernles🍎|
@@ -24,8 +24,8 @@
 |1|50.34(68.11/50.17/41.27)|10.73 |54.21(72.43/55.15/43.16)|11.27 | |
 |2|48.72(64.50/47.82/41.04)|10.43 |53.94(69.79/55.14/44.11) |12.37 | |
 |3|| | | |OSError: [Errno 12] Cannot allocate memory, Epoch 7|
-|4|| | | | |
-|5|| | | | |
+|4|47.10(59.50/47.86/40.23)|12.28 |53.08(64.60/57.54/43.96) |13.3 |Network broken, Epoch27 |
+|5|51.45(67.53/47.94/45.13)|11.54 |55.81(72.44/56.50/45.82) |13.62 |Network broken, Epoch 22 |
 |6|| | | | |
 |7|| | | | |
 |8|| | | | |
