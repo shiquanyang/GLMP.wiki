@@ -40,10 +40,10 @@
 |10|31.81(41.24/38.91/22.82)|7.58 |37.14(42.39/51.52/26.14) |7.99 |Network broken, Epoch 3 |
 |11|| | | | |
 |12|| | | | |
-|13|| | | | |
-|14|| | | | |
-|15|| | | | |
-|16|| | | | |
+|13|| | | |Cannot allocate memory, Epoch 1 |
+|14|| | | |Cannot allocate memory, Epoch 1 |
+|15|| | | |Cannot allocate memory, Epoch 1 |
+|16|| | | |Cannot allocate memory, Epoch 1 |
 |17|| | | | |
 
 ## 💯DataAnalysises&Conclusions
