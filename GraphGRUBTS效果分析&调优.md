@@ -30,6 +30,7 @@
 |23|2019-09-27-10pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"head->dependent"🍎, 🍎"maxhops":3🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎adjust encoder, add recurrent attention component, maxhops=3, state[k]--->state[k]+edge_embedding🍎|
 |24|2019-09-27-10pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"head->dependent"🍎, 🍎"maxhops":6🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎adjust encoder, add recurrent attention component, maxhops=6, state[k]--->state[k]+edge_embedding🍎|
 |25|2019-09-27-10pm ~ ?|10.100.144.30|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"head->dependent"🍎, 🍎"maxhops":6🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎adjust encoder, add recurrent attention component, maxhops=6, state[k]--->state[k]+edge_embedding🍎|
+|26|2019-09-27-10pm ~ ?|0.100.144.60|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"head->dependent"🍎, 🍎"maxhops":6🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎adjust encoder, add recurrent attention component, maxhops=3, state[k]--->state[k]+edge_embedding🍎|
 
 
 ## 👍ExperimentResults
@@ -54,13 +55,15 @@
 |15|| | | |Cannot allocate memory, Epoch 1 |
 |16|| | | |Cannot allocate memory, Epoch 1 |
 |17|| | | | |
-|18|| | | | |
+|18|38.48(51.79/51.35/24.13)|6.71 |40.94(55.57/50.93/26.96) |7.25 | |
 |19|50.42(66.26/47.20/44.06)|11.92 |55.32(73.68/53.53/45.70) |12.96 | |
 |20|48.92(62.56/49.82/41.30)|11.62 |51.54(63.05/55.52/42.70) |11.96 | |
 |21|| | | | |
 |22|| | | | |
 |23|| | | | |
 |24|| | | | |
+|25|| | | | |
+|26|| | | | |
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
