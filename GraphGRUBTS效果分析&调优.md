@@ -49,6 +49,7 @@
 |9|32.75(44.44/35.21/25.26)|7.14 |36.62(39.50/46.50/29.48) |7.84 |Network broken, Epoch 3 |
 |10|31.81(41.24/38.91/22.82)|7.58 |37.14(42.39/51.52/26.14) |7.99 |Network broken, Epoch 3 |
 |11|51.63(65.97/47.82/46.39)|10.96 |56.14(68.55/54.47/49.90) |11.4 |SuboptimalModel, OptimalModel:Dev-ENTF1:52.06(65.77/50.50/45.84),DEV-BLEU:11.27,Test-ENTF1:54.89(74.20/50.63/46.10),Test-BLEU:7.94 |
+|11(2)|50.67(66.90/48.10/43.74)|11.31 |55.48(70.66/55.35/46.78) |11.52 |Second run of baseline, conclusion is that my implementation has no bugs because it met with the original baseline performance. |
 |12|49.73(65.48/48.69/42.16)|11.98 |54.17(68.32/54.46/45.83) |12.55 |SuboptimalModel, OptimalModel:Dev-ENTF1:52.06(65.77/50.50/45.84),DEV-BLEU:11.27,Test-ENTF1:53.71(68.18/54.95/44.66), Test-BLEU:12.74 |
 |13|| | | |Cannot allocate memory, Epoch 1 |
 |14|| | | |Cannot allocate memory, Epoch 1 |
