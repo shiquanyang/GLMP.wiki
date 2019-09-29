@@ -36,6 +36,7 @@
 |29|2019-09-29-12pm ~ ?|10.100.144.71|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":10🍎, "MAX_DEPENDENCIES_PER_NODE":9, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎shared kernel, reverse graph, maxdeps=9, maxhops=6, masked recurrent attention, multiplive edge-embedding🍎|
 |30|2019-09-29-12pm ~ ?|10.100.144.88|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":10🍎, "MAX_DEPENDENCIES_PER_NODE":9, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎shared kernel, reverse graph, maxdeps=9, maxhops=6, masked recurrent attention, multiplive edge-embedding🍎|
 |31|2019-09-29-12pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎shared kernel, reverse graph, maxdeps=7, maxhops=6, masked recurrent attention, multiplive edge-embedding, initial_query_vecetor=zeros🍎|
+|32|2019-09-30-01am ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":4🍎, "MAX_DEPENDENCIES_PER_NODE":3, 🍎"dep_direction":"head->dependent"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎shared kernel, maxdeps=3, maxhops=1, masked recurrent attention, multiplive edge-embedding, initial_query_vecetor=ones, add non-linearity in encoder.🍎|
 
 
 ## 👍ExperimentResults
@@ -75,6 +76,7 @@
 |29|| | | | |
 |30|| | | | |
 |31|| | | | |
+|32|| | | |add non-linearity |
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
