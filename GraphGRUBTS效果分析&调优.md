@@ -75,12 +75,12 @@
 |26|40.78(51.95/35.06/38.27)|7.33 |41.56(55.57/35.70/36.72) |7.17 |encoder recurrent attention softmax no mask  |
 |27|| | | | |
 |28|44.82(61.10/48.63/34.16)|9.95 |48.35(63.68/50.29/38.42) |9.03 |OSError: [Errno 12] Cannot allocate memory, Epoch 28 |
-|29|| | | | |
+|29|39.81(55.51/38.54/32.39)|3.92 |37.90(59.50/24.81/32.67) |4.19 | |
 |30|38.20(47.96/44.86/29.29)|7.86 |37.92(46.62/41.30/31.03) |7.78 |OSError: [Errno 12] Cannot allocate memory, Epoch 23 |
-|31|| | | | |
-|32|| | | |add non-linearity |
-|33|| | | | |
-|34|| | | | |
+|31|44.57(56.45/45.77/37.71) |5.83 |3.79(0.00/2.42/6.73) |0.0 | |
+|32|43.43(56.39/54.64/30.23)|9.13 |42.30(59.32/50.52/27.92) |10.13 |add non-linearity |
+|33|| | | |OSError: [Errno 12] Cannot allocate memory |
+|34|| | | |OSError: [Errno 12] Cannot allocate memory |
 |35|| | | | |
 
 ## 💯DataAnalysises&Conclusions
