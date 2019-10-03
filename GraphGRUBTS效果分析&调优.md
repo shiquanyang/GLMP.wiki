@@ -81,7 +81,7 @@
 |32|43.43(56.39/54.64/30.23)|9.13 |42.30(59.32/50.52/27.92) |10.13 |add non-linearity |
 |33|| | | |OSError: [Errno 12] Cannot allocate memory |
 |34|| | | |OSError: [Errno 12] Cannot allocate memory |
-|35|| | | | |
+|35|41.05(50.37/48.74/31.76)|10.28 |43.69(55.53/54.66/30.78) |9.73 | |
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
