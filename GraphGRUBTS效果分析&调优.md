@@ -43,6 +43,7 @@
 |36|2019-10-03-08pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":6🍎, "MAX_DEPENDENCIES_PER_NODE":5, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎reverse to the original version of GraphGRU to analysis deeply, revgraph=1, maxdeps=5🍎|
 |37|2019-10-03-08pm ~ ?|10.100.144.71|"GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎TF_baseline, for comparison with GraphGRU.🍎|
 |38|2019-10-03-08pm ~ ?|10.100.228.88|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":6🍎, "MAX_DEPENDENCIES_PER_NODE":5, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎reverse to the original version of GraphGRU to analysis deeply, revgraph=1, maxdeps=5🍎|
+|39|2019-10-04-07pm ~ ?|10.100.144.71|"GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":8🍎, "early_stop":"ENTF1"}| 🍎BERT-ENCODER, pytorch version implementation, in order to validate BERT performance.🍎|
 
 
 ## 👍ExperimentResults
@@ -89,6 +90,7 @@
 |36|| | | ||
 |37|49.62(57.43/47.48/46.80)|12.63 |55.90(71.84/54.36/47.55) |12.59 |Baseline|
 |38|| | | ||
+|39|| | | ||
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
