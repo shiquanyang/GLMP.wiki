@@ -45,6 +45,8 @@
 |38|2019-10-03-08pm ~ ?|10.100.228.88|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":6🍎, "MAX_DEPENDENCIES_PER_NODE":5, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎reverse to the original version of GraphGRU to analysis deeply, revgraph=1, maxdeps=5🍎|
 |39|2019-10-04-07pm ~ ?|10.100.144.71|"GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":8🍎, "early_stop":"ENTF1"}| 🍎BERT-ENCODER, pytorch version implementation, in order to validate BERT performance.🍎|
 |40|2019-10-04-08pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎reverse to the original version of GraphGRU to analysis deeply, revgraph=1, maxdeps=7🍎|
+|41|2019-10-05-08pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎reverse to the original version of GraphGRU to analysis deeply, revgraph=1, maxdeps=7, replace encoder output last hidden with all hidden states average🍎|
+
 
 
 ## 👍ExperimentResults
@@ -93,6 +95,7 @@
 |38|| | | |OSError: [Errno 12] Cannot allocate memory. Killed.|
 |39|50.80(69.99/46.63/43.23)|10.33 |53.10(68.98/53.39/43.78) |11.88 |BERT Encoder|
 |40|| | | ||
+|41|| | | ||
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
