@@ -47,7 +47,8 @@
 |40|2019-10-04-08pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎reverse to the original version of GraphGRU to analysis deeply, revgraph=1, maxdeps=7🍎|
 |41|2019-10-05-08pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"dependent->head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎reverse to the original version of GraphGRU to analysis deeply, revgraph=1, maxdeps=7, replace encoder output last hidden with all hidden states average🍎|
 |42|2019-10-06-08pm ~ ?|10.100.228.88|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-directional"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎add bi-directional dependency relations, maxdeps=7🍎|
-
+|43|2019-10-07-08pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-directional"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎reverse to the original version of GraphGRU to analysis deeply, revgraph=1, maxdeps=7, remove edge-types🍎|
+|44|2019-10-07-08pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-directional"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎reverse to the original version of GraphGRU to analysis deeply, revgraph=1, maxdeps=7, remove edge-types🍎|
 
 
 ## 👍ExperimentResults
@@ -98,6 +99,8 @@
 |40|50.57(63.96/48.62/44/75)|9.58 |53.31(62.90/57.02/45.72) |8.23 ||
 |41|49.30|10.62 |51.22(68.07/51.09/41.56) |9.75 ||
 |42|| | | ||
+|43|| | | ||
+|44|| | | ||
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
