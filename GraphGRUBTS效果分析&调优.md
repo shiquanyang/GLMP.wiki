@@ -102,7 +102,7 @@
 |40|50.57(63.96/48.62/44/75)|9.58 |53.31(62.90/57.02/45.72) |8.23 ||
 |41|49.30|10.62 |51.22(68.07/51.09/41.56) |9.75 ||
 |42|40.11(54.35/49.73/27.16)|6.2 |38.38(52.74/41.24/28.50) |5.59 |Add Reverse Dependency Relations(Head->Dependent&Dependent->Head)|
-|43|54.04(N/N/N)|N |57.59(72.78/60.36/47.29) |11.68 |Core Features:1.remove edge-types. 2.bi-directional relations. 3.before adjust cell architecture *no softmax attention in GraphGRUCell*. 4.batch_size=64. 5.maxdeps=7|
+|43|54.04(N/N/N)|N |57.59(72.78/60.36/47.29) |11.68 |Core Features:1.remove edge-types. 2.bi-directional relations. 3.before adjust cell architecture *no softmax attention in GraphGRUCell*. 4.batch_size=64. 5.maxdeps=7. 模型路径: 10.100.228.85:/home/yimeng/shiquan/GraphGRU_reverse/GLMP|
 |44|50.50(N/N/N)|N |55.48(72.71/55.96/45.26) |12.15 ||
 |45|| | | ||
 |46|| | | ||
