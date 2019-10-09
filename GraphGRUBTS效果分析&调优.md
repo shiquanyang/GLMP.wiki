@@ -51,6 +51,8 @@
 |44|2019-10-07-08pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-directional"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎reverse to the original version of GraphGRU to analysis deeply, maxdeps=7, remove edge-types🍎|
 |45|2019-10-08-07pm ~ ?|10.100.144.30|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-directional"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎adjust GraphGRUCell Architecture: from update gate to softmax attention, reverse to the original version of GraphGRU to analysis deeply, maxdeps=7, remove edge-types, bi-directional dependency relations🍎|
 |46|2019-10-08-09pm ~ ?|10.100.144.71|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"Dependent->Head"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎adjust GraphGRUCell Architecture: from update gate to softmax attention, reverse to the original version of GraphGRU to analysis deeply, maxdeps=7, single-directional dependency relations🍎|
+|47|2019-10-09-04pm ~ ?|10.100.144.88|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎adjust GraphGRUCell Architecture: from update gate to softmax attention, add masked softmax attention + raw input_hidden for output transformed input_hidden for attention cal, reverse to the original version of GraphGRU to analysis deeply, maxdeps=7, remove edge-types, bi-directional dependency relations🍎|
+
 
 ## 👍ExperimentResults
 
@@ -104,6 +106,7 @@
 |44|50.50(N/N/N)|N |55.48(72.71/55.96/45.26) |12.15 ||
 |45|| | | ||
 |46|| | | ||
+|47|| | | ||
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
