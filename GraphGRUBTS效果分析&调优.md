@@ -111,7 +111,7 @@
 |45|| | | ||
 |46|| | | ||
 |47|49.23(63.81/52.29/39.88)|10.79 |51.37(71.03/56.01/37.44) |12.9 ||
-|48|| | | ||
+|48|52.09(65.65/48.74/46.97)|11.61 |56.71(70.96/56.89/48.37) |12.5 |Core Features:1.remove edge-types. 2.bi-directional relations. 3.*masked softmax attention*. 4.*additive attention*. 5.*attention and output use different hidden states*. 6.batch_size=32. 7.maxdeps=7. 模型路径：10.100.144.60:/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention/GLMP/|
 |49|46.65(56.20/49.01/40.31)|10.63 |51.69(63.84/53.50/43.67)|10.46 ||
 |50|51.86(62.77/54.54/44.65)|11.48 |53.52(69.22/57.78/42.09) |10.61 ||
 |51|| | | ||
