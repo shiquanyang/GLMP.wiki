@@ -108,10 +108,10 @@
 |42|40.11(54.35/49.73/27.16)|6.2 |38.38(52.74/41.24/28.50) |5.59 |Add Reverse Dependency Relations(Head->Dependent&Dependent->Head)|
 |43|54.04(N/N/N)|N |57.59(72.78/60.36/47.29) |11.68 |Core Features:1.remove edge-types. 2.bi-directional relations. 3.before adjust cell architecture *no softmax attention in GraphGRUCell*. 4.batch_size=64. 5.maxdeps=7. 模型路径: 10.100.228.85:/home/yimeng/shiquan/GraphGRU_reverse/GLMP|
 |44|50.50(N/N/N)|N |55.48(72.71/55.96/45.26) |12.15 ||
-|45|| | | ||
+|45|48.16(N/N/N)|N |54.11(67.77/52.47/47.13) |10.36 |模型路径：10.100.144.30:/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.4816/ckpt-11 -maxdeps=7 -rec=1|
 |46|| | | ||
 |47|49.23(63.81/52.29/39.88)|10.79 |51.37(71.03/56.01/37.44) |12.9 ||
-|48|52.09(65.65/48.74/46.97)|11.61 |56.71(70.96/56.89/48.37) |12.5 |Core Features:1.remove edge-types. 2.bi-directional relations. 3.*masked softmax attention*. 4.*additive attention*. 5.*attention and output use different hidden states*. 6.batch_size=32. 7.maxdeps=7. 模型路径：10.100.144.60:/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention/GLMP/|
+|48|52.09(65.65/48.74/46.97)|11.61 |56.71(70.96/56.89/48.37) |12.5 |Core Features:1.remove edge-types. 2.bi-directional relations. 3.*masked softmax attention*. 4.*additive attention*. 5.*attention and output use different hidden states*. 6.batch_size=32. 7.maxdeps=7. 模型路径：10.100.144.60:/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.5209/ckpt-12 -rec=1 -maxdeps=7|
 |49|46.65(56.20/49.01/40.31)|10.63 |51.69(63.84/53.50/43.67)|10.46 ||
 |50|51.86(62.77/54.54/44.65)|11.48 |53.52(69.22/57.78/42.09) |10.61 ||
 |51|| | | ||
