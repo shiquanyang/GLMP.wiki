@@ -120,7 +120,7 @@
 |48|52.09(65.65/48.74/46.97)|11.61 |56.71(70.96/56.89/48.37) |12.5 |Core Features:1.remove edge-types. 2.bi-directional relations. 3.*masked softmax attention*. 4.*additive attention*. 5.*attention and output use different hidden states*. 6.batch_size=32. 7.maxdeps=7. 模型路径：10.100.144.60:/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.5209/ckpt-12 -rec=1 -maxdeps=7|
 |49|46.65(56.20/49.01/40.31)|10.63 |51.69(63.84/53.50/43.67)|10.46 ||
 |50|51.86(62.77/54.54/44.65)|11.48 |53.52(69.22/57.78/42.09) |10.61 ||
-|51|| | | ||
+|51|47.30(60.64/52.33/37.47)|11.36 |53.93/71.12/61.00/40.08 |11.84 ||
 |52|| | | ||
 |53|| | | ||
 |54|| | | ||
