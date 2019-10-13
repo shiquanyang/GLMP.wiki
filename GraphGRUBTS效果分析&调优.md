@@ -63,6 +63,8 @@
 |56|2019-10-11-11pm ~ ?|10.100.144.71|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎adjust GraphGRUCell Architecture: from update gate to softmax attention, add masked softmax attention + raw input_hidden for output transformed input_hidden for attention cal, change multiplicative attention to additive attention, reverse to the original version of GraphGRU to analysis deeply, maxdeps=7, remove edge-types, bi-directional dependency relations🍎|
 |57|2019-10-11-11pm ~ ?|10.100.144.88|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎adjust GraphGRUCell Architecture: from update gate to softmax attention, add masked softmax attention + raw input_hidden for output transformed input_hidden for attention cal, change multiplicative attention to additive attention, reverse to the original version of GraphGRU to analysis deeply, maxdeps=7, remove edge-types, bi-directional dependency relations🍎|
 |58|2019-10-12-07pm ~ ?|10.100.228.170|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}| 🍎reverse to the original version of GraphGRU to analysis deeply, maxdeps=7, remove edge-types, bi-directional dependency relations, only use new_hidden_state as word_representations.🍎|
+|59|2019-10-13-05pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-directional"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎reverse to the original version of GraphGRU to analysis deeply, maxdeps=7, remove edge-types, bi-directional relations, adjust GraphGRUCell Architecture: from update gate to softmax attention, add masked softmax attention + raw input_hidden for output transformed input_hidden for attention cal, change multiplicative attention to additive attention, add non-linearity(tanh) to output h.🍎|
+|60|2019-10-13-05pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-directional"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":64🍎, "early_stop":"ENTF1"}| 🍎reverse to the original version of GraphGRU to analysis deeply, maxdeps=7, remove edge-types, bi-directional relations, adjust GraphGRUCell Architecture: from update gate to softmax attention, add masked softmax attention + raw input_hidden for output transformed input_hidden for attention cal, change multiplicative attention to additive attention, add non-linearity(tanh) to output h.🍎|
 
 
 ## 👍ExperimentResults
@@ -129,6 +131,8 @@
 |56|| | | ||
 |57|| | | ||
 |58|| | | ||
+|59|| | | ||
+|60|| | | ||
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
