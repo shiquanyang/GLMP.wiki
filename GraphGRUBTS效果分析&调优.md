@@ -134,9 +134,9 @@
 |56|48.57(61.67/50.59/40.60)|11.82 |51.86(67.54/53.80/41.73) |12.07 |Due to bad initialisation.|
 |57|52.21(63.45/53.61/45.56)|10.31 |55.35(72.67/54.01/46.09) |9.38 ||
 |58|| | | ||
-|59|52.99(69.98/47.82/47.15)|11.18 |55.78/72.15/51.96/48.44 |10.46 |Overfitting?|
+|59|52.99(69.98/47.82/47.15)|11.18 |55.78(72.15/51.96/48.44) |10.46 |Overfitting?|
 |60|| | | ||
-|61|50.62(66.91/44.74/45.56)|11.15 |56.12(73.81/54.86/46.60) |13.66 |Metrics at epoch 13, not the end.|
+|61|50.99(66.84/54.44/40.77)[suboptimal:50.62(66.91/44.74/45.56)]|12.26[suboptimal:11.15] |56.00(71.14/57.27/46.56)[suboptimal:56.12(73.81/54.86/46.60)] |13.45[suboptimal:13.66] |[Suboptimal:Metrics at epoch 13, not the end.].模型路径：10.100.144.30:/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention_60/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.5099/ckpt-18|
 |62|| | | ||
 |63|52.47(64.52/53.11/45.84)[suboptimal:51.93(63.73/46.82/48.75)]|12.46[suboptimal:13.13] |57.31(71.90/59.68/47.58)[suboptimal:56.57(69.43/56.10/49.41)] |12.86[suboptimal:13.4] |Core Features:1.remove edge-types. 2.bi-directional relations. 3.*masked softmax attention*. 4.*additive attention*. 5.*attention and output use different hidden states*. 6.batch_size=32. 7.maxdeps=7. 模型路径：/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.5247/ckpt-13 -rec=1 -maxdeps=7[suboptimal模型路径：/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.5193/ckpt-12 -rec=1 -maxdeps=7]|
 
