@@ -133,7 +133,7 @@
 |55|50.74(60.09/46.72/48.21)|9.79 |56.47(68.94/54.24/50.51) |11.02 ||
 |56|48.57(61.67/50.59/40.60)|11.82 |51.86(67.54/53.80/41.73) |12.07 |Due to bad initialisation.|
 |57|52.21(63.45/53.61/45.56)[suboptimal:51.55(67.08/53.81/42.17)]|10.31[suboptimal:11.38] |55.35(72.67/54.01/46.09)[suboptimal:55.36(70.83/55.41/46.41)] |9.38[suboptimal:10.61] ||
-|58|| | | ||
+|58|46.50(62.08/47.48/37.85)|12.09 |50.84(67.82/52.73/39.99) |11.95 ||
 |59|52.99(69.98/47.82/47.15)|11.18 |55.78(72.15/51.96/48.44) |10.46 |Overfitting?|
 |60|| | | ||
 |61|50.99(66.84/54.44/40.77)[suboptimal:50.62(66.91/44.74/45.56)]|12.26[suboptimal:11.15] |56.00(71.14/57.27/46.56)[suboptimal:56.12(73.81/54.86/46.60)] |13.45[suboptimal:13.66] |[Suboptimal:Metrics at epoch 13, not the end.].模型路径：10.100.144.30:/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention_60/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.5099/ckpt-18 [suboptimal模型路径:10.100.144.30:/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention_60/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.5062/ckpt-13]|
