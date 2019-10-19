@@ -145,11 +145,11 @@
 |61|50.99(66.84/54.44/40.77)[suboptimal:50.62(66.91/44.74/45.56)]|12.26[suboptimal:11.15] |56.00(71.14/57.27/46.56)[suboptimal:56.12(73.81/54.86/46.60)] |13.45[suboptimal:13.66] |[Suboptimal:Metrics at epoch 13, not the end.].模型路径：10.100.144.30:/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention_60/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.5099/ckpt-18 [suboptimal模型路径:10.100.144.30:/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention_60/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.5062/ckpt-13]|
 |62|51.06(63.82/51.29/44.29)|11.69 |55.41(63.51/58.76/48.88) |11.13 ||
 |63|52.47(64.52/53.11/45.84)[suboptimal:51.93(63.73/46.82/48.75)]|12.46[suboptimal:13.13] |57.31(71.90/59.68/47.58)[suboptimal:56.57(69.43/56.10/49.41)] |12.86[suboptimal:13.4] |Core Features:1.remove edge-types. 2.bi-directional relations. 3.*masked softmax attention*. 4.*additive attention*. 5.*attention and output use different hidden states*. 6.batch_size=32. 7.maxdeps=7. 模型路径：/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.5247/ckpt-13 -rec=1 -maxdeps=7[suboptimal模型路径：/home/student.unimelb.edu.au/shiquan/GraphGRU_softmax_attention/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.5193/ckpt-12 -rec=1 -maxdeps=7]|
-|64|| | | ||
+|64|48.07(61.07/48.84/40.88)[48.75(61.34/47.60/42.87)]|10.16[10.63] |54.67(68.61/58.34/44.59)[55.42(68.82/57.31/46.64)] |10.48[11.32] |Metrics at Epoch 12.[Metrics at Epoch 13.]|
 |65|| | | ||
 |66|| | | ||
-|67|| | | ||
-|68|| | | ||
+|67|49.29(61.49/50.78/42.10)|11.11 |52.49(67.31/55.27/42.39) |11.55 |Metrics at Epoch 11.|
+|68|49.90(59.74/49.45/45.06)|12.18 |57.18(68.83/57.96/50.03) |11.9 |Metrics at Epoch 11.|
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
