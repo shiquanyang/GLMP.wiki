@@ -161,7 +161,7 @@
 |71|| | | ||
 |72|| | | ||
 |73|| | | ||
-|74|| | | ||
+|74|| |32.14(51.79/41.21/15.75) |8.04 |OOM...|
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
