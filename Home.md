@@ -14,3 +14,4 @@
 
 ## :kissing_heart:BTS results&analyze&fine-tune
 [GraphGRU BTS](https://github.com/yangshiquan/GLMP/wiki/GraphGRUBTS效果分析&调优)
+[KnowledgeGraph BTS](https://github.com/yangshiquan/GLMP/wiki/KnowledgeGraph效果分析&调优)
