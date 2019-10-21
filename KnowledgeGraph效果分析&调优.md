@@ -29,6 +29,8 @@
 |6|| | | ||
 |7|| | | ||
 |8|| | | ||
+|9|| | | ||
+|10|| | | ||
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
