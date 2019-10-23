@@ -18,7 +18,8 @@
 |11|2019-10-21-08pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":8🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":2, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"elu", "layer":2, "dropout":0.2,}| 🍎🍎 ***knowledge graph architecture, nheads=2, attention_vector initialization method change from zeros to glorot_uniform.*** 🍎🍎|
 |12|2019-10-23-11am ~ ?|10.100.144.88|"GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":8🍎, "early_stop":"ENTF1"}| 🍎 ***Rerun tensorflow baseline, in order to see the impact of data to the performance.*** 🍎🍎|
 |13|2019-10-23-06pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":8🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":8, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":2, "dropout":0.2,}| 🍎🍎 ***knowledge graph architecture, nheads=8, FIX GAT BUG, rerun to test performance. *** 🍎🍎|
-|14|2019-10-23-11pm ~ ?|10.100.144.71|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":8🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":8, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":2, "dropout":0.2,}| 🍎🍎 ***knowledge graph architecture, nheads=8, FIX GAT BUG, CHANGE KNOWLEDGE GRAPH BUILD APPROACH TO FULL FEATURES VERSION. *** 🍎🍎|
+|14|2019-10-23-11pm ~ ?|10.100.144.71|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":8🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":8, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":2, "dropout":0.2,}| 🍎🍎 ***knowledge graph architecture, nheads=8, FIX GAT BUG, CHANGE KNOWLEDGE GRAPH BUILD APPROACH TO FULL FEATURES VERSION, nheads=8. *** 🍎🍎|
+|15|2019-10-23-11pm ~ ?|10.100.144.60|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":8🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":8, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":2, "dropout":0.2,}| 🍎🍎 ***knowledge graph architecture, nheads=12, FIX GAT BUG, CHANGE KNOWLEDGE GRAPH BUILD APPROACH TO FULL FEATURES VERSION, nheads=12. *** 🍎🍎|
 
 
 ## 👍ExperimentResults
@@ -38,6 +39,9 @@
 |10|36.17(49.46/46.12/23.51)|7.86 |38.68(48.82/53.99/24.34) |7.9 ||
 |11|37.78(54.87/43.66/25.49)|8.17 |41.51(56.16/56.73/24.62) |7.87 ||
 |12|| | | ||
+|13|| | | ||
+|14|| | | ||
+|15|| | | ||
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
