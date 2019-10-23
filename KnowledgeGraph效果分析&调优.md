@@ -16,6 +16,8 @@
 |9|2019-10-21-08pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":8🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":4, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"elu", "layer":2, "dropout":0.2,}| 🍎🍎 ***knowledge graph architecture, nheads=4, attention_vector initialization method change from zeros to glorot_uniform, abh=1, abg=1.*** 🍎🍎|
 |10|2019-10-21-08pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":8🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":4, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"elu", "layer":2, "dropout":0.2,}| 🍎🍎 ***knowledge graph architecture, nheads=4, attention_vector initialization method change from zeros to glorot_uniform, abg=1.*** 🍎🍎|
 |11|2019-10-21-08pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":8🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":2, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"elu", "layer":2, "dropout":0.2,}| 🍎🍎 ***knowledge graph architecture, nheads=2, attention_vector initialization method change from zeros to glorot_uniform.*** 🍎🍎|
+|12|2019-10-23-11am ~ ?|10.100.144.88|"GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":8🍎, "early_stop":"ENTF1"}| 🍎 ***Rerun tensorflow baseline, in order to see the impact of data to the performance.*** 🍎🍎|
+
 
 ## 👍ExperimentResults
 
@@ -33,6 +35,7 @@
 |9|| | | ||
 |10|| | | ||
 |11|| | | ||
+|12|| | | ||
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
