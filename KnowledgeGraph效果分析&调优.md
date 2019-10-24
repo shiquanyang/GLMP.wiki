@@ -43,6 +43,9 @@
 |12|45.77(59.56/48.63/36.96)|9.44 |48.28(63.63/54.48/35.99) |10.35 ||
 |13|| | | ||
 |14|| | | ||
+|15|| | | ||
+|16|| | | ||
+|17|| | | ||
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
