@@ -71,7 +71,6 @@
 |27|| | | ||
 |28|| | | ||
 |29|| | | ||
-|30|| | | ||
 
 
 ## 💯DataAnalysises&Conclusions
