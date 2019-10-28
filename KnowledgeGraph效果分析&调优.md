@@ -28,6 +28,7 @@
 |21|2019-10-26-06pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.2,}| 🍎🍎 ***Modify graph architecture, from Pure Graph to Graph Memory, GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.2.*** 🍎🍎|
 |22|2019-10-26-06pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.2,}| 🍎🍎 ***Modify graph architecture, from Pure Graph to Graph Memory, GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.2, hop-wise GAT-layer.*** 🍎🍎|
 |23|2019-10-27-06pm ~ ?|10.100.144.30|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.2,}| 🍎🍎 ***Modify graph architecture, from Pure Graph to Graph Memory, GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.2, hop-wise GAT-layer, remove gat-nonlinearity and dropout , adjust local pointer loss weight to 3.0.*** 🍎🍎|
+|24|2019-10-27-06pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.2,}| 🍎🍎 ***Modify graph architecture, from Pure Graph to Graph Memory, GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.2, hop-wise GAT-layer, remove gat-nonlinearity and dropout , adjust local pointer loss weight to 3.0.*** 🍎🍎|
 
 
 ## 👍ExperimentResults
@@ -54,7 +55,7 @@
 |17|22.16(34.12/35.85/8.04)|7.75 |32.29(52.13/51.29/10.30) |7.16 ||
 |18|18.01(26.05/25.66/9.42)|2.8 |26.16(54.77/18.68/13.78) |3.14 ||
 |19|| | | ||
-|20|| | | ||
+|20|38.85(51.86/48.27/26.64)|9.64 |44.17(59.25/50.59/31.89) |9.96 ||
 |21|39.21(52.29/46.97/27.92)|9.56 |43.13(54.72/53.33/30.78) |10.38 ||
 |22|40.94(60.88/47.44/26.82)|8.84 |43.26(61.52/56.08/25.61) |10.27 ||
 |23|| | | ||
