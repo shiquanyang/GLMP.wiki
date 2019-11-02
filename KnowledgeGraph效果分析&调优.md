@@ -60,6 +60,7 @@
 |53|2019-11-02-11pm ~ ?|10.100.144.88|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":🍎3🍎, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.0,}| 🍎🍎 ***PYTORCH VERSION graph memory (without GraphGRU), GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.0, hop-wise GAT-layer, remove gat-nonlinearity, adjust local pointer loss weight to 1.0, transformed_full_features version, add head-pointer (combination method with global pointer is "WEIGHTED ADD(1.0,0.1)"),head_pointer_loss weight 1.0, add shared-layer.*** 🍎🍎|
 |54|2019-11-02-11pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":🍎3🍎, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.0,}| 🍎🍎 ***PYTORCH VERSION graph memory (without GraphGRU), GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.0, hop-wise GAT-layer, remove gat-nonlinearity, adjust local pointer loss weight to 1.0, transformed_full_features version, add head-pointer (combination method with global pointer is "WEIGHTED ADD(a,b)"),head_pointer_loss weight 1.0, add shared-layer, add LTR to learn weight to combine two pointers.*** 🍎🍎|
 |55|2019-11-02-11pm ~ ?|10.100.144.30|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":🍎3🍎, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.0,}| 🍎🍎 ***PYTORCH VERSION graph memory (without GraphGRU), GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.0, hop-wise GAT-layer, remove gat-nonlinearity, adjust local pointer loss weight to 1.0, transformed_full_features version, add head-pointer (combination method with global pointer is "WEIGHTED ADD(a,b)"),head_pointer_loss weight 1.0, add shared-layer, add LTR to learn weight to combine two pointers.*** 🍎🍎|
+|56|2019-11-02-11pm ~ ?|10.100.144.71|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":🍎3🍎, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.0,}| 🍎🍎 ***PYTORCH VERSION graph memory (without GraphGRU), GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.0, hop-wise GAT-layer, remove gat-nonlinearity, adjust local pointer loss weight to 1.0, transformed_full_features version, add head-pointer ,head_pointer_loss weight 1.0, add shared-layer, add LTR to learn weight to combine three pointers (a*local+b*global+c*head).*** 🍎🍎|
 
 
 ## 👍ExperimentResults
@@ -119,9 +120,10 @@
 |50|46.54(58.04/49.55/38.83)|13.23 | |50.79(66.93/54.63/39.35) |13.24|
 |51|49.97(59.90/50.14/44.70)|11.61 |54.46(66.33/55.79/46.86) |12.17 ||
 |52|46.30(59.45/50.77/36.89)|11.8 |50.55(63.19/52.61/42.11) |13.03 ||
-|53|| | | ||
+|53|50.09(62.51/53.34/41.77)|12.67 |55.58(67.07(55.57/48.96)) |12.48 ||
 |54|| | | ||
 |55|| | | ||
+|56|| | | ||
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
