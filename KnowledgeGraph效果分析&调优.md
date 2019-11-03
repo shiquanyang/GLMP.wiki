@@ -64,7 +64,7 @@
 |57|2019-11-02-11pm ~ ?|10.100.144.88|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":🍎3🍎, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.0,}| 🍎🍎 ***PYTORCH VERSION graph memory (without GraphGRU), GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.0, hop-wise GAT-layer, remove gat-nonlinearity, adjust local pointer loss weight to 1.0, transformed_full_features version, add head-pointer combination method with global pointer is "WEIGHTED MULTIPLY(a * global * head),head_pointer_loss weight 1.0, add shared-layer.*** 🍎🍎|
 |58|2019-11-02-11pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":🍎3🍎, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.0,}| 🍎🍎 ***PYTORCH VERSION graph memory (without GraphGRU), GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.0, hop-wise GAT-layer, remove gat-nonlinearity, adjust local pointer loss weight to 1.0, transformed_full_features version, add head-pointer combination method with global pointer is "WEIGHTED ADD(1.0,0.1),head_pointer_loss weight 1.0, add shared-layer, TEACHER_FORCING_RATIO=0.3.*** 🍎🍎|
 |59|2019-11-02-11pm ~ ?|10.100.144.60|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":🍎3🍎, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.0,}| 🍎🍎 ***PYTORCH VERSION graph memory (without GraphGRU), GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.0, hop-wise GAT-layer, remove gat-nonlinearity, adjust local pointer loss weight to 1.0, transformed_full_features version, add head-pointer combination method with global pointer is "WEIGHTED ADD(1.0,0.1),head_pointer_loss weight 1.0, add shared-layer, TEACHER_FORCING_RATIO=0.7.*** 🍎🍎|
-
+|60|2019-11-02-11pm ~ ?|10.100.144.88|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":🍎3🍎, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.0,}| 🍎🍎 ***PYTORCH VERSION graph memory (without GraphGRU), GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.0, hop-wise GAT-layer, remove gat-nonlinearity, adjust local pointer loss weight to 1.0, transformed_full_features version, add head-pointer (combination method with global pointer is "WEIGHTED ADD(a,b)"),head_pointer_loss weight 1.0, add shared-layer, add LTR to learn weight to combine two pointers, use different linear layers for global pointer and head pointer.*** 🍎🍎|
 
 ## 👍ExperimentResults
 
@@ -112,7 +112,7 @@
 |39|47.06(57.71/48.39/40.75)|10.15 |53.74(72.33/53.17/43.32) |10.14 ||
 |40|| | | |Killed, bad performance.|
 |41|41.97(52.21/48.34/32.97)|11.29 |38.75(52.46/46.88/26.33) |8.61 ||
-|42|49.74(58.48/53.11/43.25)|12.31 |59.06(70.90/60.87/51.22) |13.31 ||
+|42|49.74(58.48/53.11/43.25)|12.31 |59.06(70.90/60.87/51.22) |13.31 |模型路径：10.100.228.85:/home/yimeng/shiquan/pytorch_graph_memory/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.4974|
 |43|46.33(61.17/49.21/36.96)|12.18 |54.60(68.99/56.26/45.37) |12.72 ||
 |44|20.00(32.47/23.03/11.78)|9.1 |26.79(44.02/35.18/12.20) |8.66 ||
 |45|42.77(55.34/43.65/35.74)|11.53 |54.31(69.92/55.57/44.59) |11.96 ||
@@ -130,6 +130,8 @@
 |57|41.40(55.17/51.28/51.28/28.55)|12.51 |50.94(63.26/56.25/40.88) |12.59 ||
 |58|47.79(57.09/47.91/42.89)|9.37 |55.04(67.30/54.19/48.43) |10.12 ||
 |59|49.46(61.79/51.09/42.13)|12.64 |53.64(60.62/54.31/49.24) |13.39 ||
+|60|46.34(59.09/49.95/37.64)|11.66 |49.16(64.71/55.71/36.54) |12.48 ||
+
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
