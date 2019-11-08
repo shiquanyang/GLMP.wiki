@@ -91,6 +91,7 @@
 |85|2019-11-08-04pm ~ ?|10.100.144.88|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":16🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.1,}| 🍎🍎 ***GraphGRU, Graph Memory, GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.0, hop-wise GAT-layer, remove gat-nonlinearity (keep dropout), transformed_full_features version, batch_size=32, replace global pointer with head pointer.*** 🍎🍎|
 |86|2019-11-08-04pm ~ ?|10.100.144.30|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":16🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.1,}| 🍎🍎 ***GraphGRU, Graph Memory, GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.0, hop-wise GAT-layer, remove gat-nonlinearity (keep dropout), transformed_full_features version, batch_size=32, replace global pointer with head pointer.*** 🍎🍎|
 |87|2019-11-08-04pm ~ ?|10.100.144.60|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":16🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.1,}| 🍎🍎 ***GraphGRU, Graph Memory, GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.0, hop-wise GAT-layer, remove gat-nonlinearity (keep dropout), transformed_full_features version, batch_size=32, replace global pointer with head pointer.*** 🍎🍎|
+|88|2019-11-08-04pm ~ ?|10.100.144.71|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":16🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"sigmoid", "layer":1, "dropout":0.1,}| 🍎🍎 ***GraphGRU, Graph Memory, GAT-1-layer, nheads=1, graphhdd=128, graph_dr=0.0, hop-wise GAT-layer, remove gat-nonlinearity (keep dropout), transformed_full_features version, batch_size=32, replace global pointer with head pointer.*** 🍎🍎|
 
 ## 👍ExperimentResults
 
@@ -183,10 +184,7 @@
 |85|| | | ||
 |86|| | | ||
 |87|| | | ||
-|38|| | | ||
-|38|| | | ||
-|38|| | | ||
-|38|| | | ||
+|88|| | | ||
 
 
 ## 💯DataAnalysises&Conclusions
