@@ -15,6 +15,7 @@
 |8|2019-11-16-07pm ~ ?|10.100.228.85|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"elu", "layer":2, "dropout":0.2,}| 🍎GraphGRU+GraphMemory+HeadPointer, multiwoz2.1 dataset, non_full_features, memory_token_size=6. 🍎🍎|
 |9|2019-11-18-08pm ~ ?|10.100.144.71|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":32🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"elu", "layer":2, "dropout":0.2,}| 🍎GLMP tensorflow baseline, multiwoz2.1 dataset, full_features, batch_size=8, early_stop=BLEU, memory_token_size=6. 🍎🍎|
 |10|2019-11-18-08pm ~ ?|10.100.144.30|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":16🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"elu", "layer":2, "dropout":0.2,}| 🍎GraphGRU+GraphMemory+HeadPointer, multiwoz2.1 dataset, non_full_features, batch_size=16, ablation study=GraphGRU. 🍎🍎|
+|11|2019-11-18-08pm ~ ?|10.100.144.60|"GraphGRU":{"input_dim":128, "hidden":128, "edge_types":50, 🍎"recurrent_size":8🍎, "MAX_DEPENDENCIES_PER_NODE":7, 🍎"dep_direction":"bi-direction"🍎}, "GLMP":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":16🍎, "early_stop":"ENTF1"}, "KnowledgeGraph":{"hidden":128, "n_heads":1, "alpha":0.2, "multi-head activiation":"leakyrelu", "output activiation":"elu", "layer":2, "dropout":0.2,}| 🍎GraphGRU+GraphMemory+HeadPointer, multiwoz2.1 dataset, non_full_features, batch_size=16, ablation study=GraphMemory. 🍎🍎|
 
 
 ## 👍ExperimentResults
@@ -32,6 +33,7 @@
 |8 |10.90(14.79/10.21/8.96/6.08)[11.61(18.72/9.36/15.36/1.75)] |6.96[5.72] |10.67(12.82/8.44/17.05/9.23)[11.72(19.48/8.65/20.00/0.0)] |7.05[6.07] |模型路径：10.100.228.85:/home/yimeng/shiquan/GraphGRU_head_pointer_multiwoz_non_full_features/GLMP/save/GLMP-MULTIWOZ/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.1090/ckpt-9. [Suboptimal模型路径：10.100.228.85:/home/yimeng/shiquan/GraphGRU_head_pointer_multiwoz_non_full_features/GLMP/save/GLMP-MULTIWOZ/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.1161/ckpt-4] |
 |9 | | | | | |
 |10 | | | | | |
+|11 | | | | | |
 
 ## 💯DataAnalysises&Conclusions
 * Avg dependencies per node (arc_direction:HEAD->DEPENDENT):
