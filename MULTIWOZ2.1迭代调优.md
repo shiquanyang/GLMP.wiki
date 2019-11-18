@@ -21,11 +21,11 @@
 |------|------|------|------|------|------|
 |0 |10.01(14.98/9.73/10.12/1.00) |3.19 |11.63(14.28/11.60/15.63/4.23) |4.03 |模型路径：10.100.228.85:/home/yimeng/shiquan/GraphGRU_head_pointer_multiwoz/GLMP/save/GLMP-KVR/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.1001 |
 |1 |15.81 |Missing. |15.08(24.57/11.27/18.33) |4.06 | |
-|2 | | | | | |
+|2 | | | | |Lost. |
 |3 |11.24(18.53/8.43/10.65/4.62) |4.22 |11.66(19.53/7.00/17.19/5.55) |4.16 |模型路径：10.100.144.60:/home/student.unimelb.edu.au/shiquan/GraphGRU_head_pointer_multiwoz/GLMP/save/GLMP-KVR/HDD128BSZ16DR0.2L3lr0.001ENTF1-0.1124/ckpt-4 |
-|4 | | | | | |
+|4 |11.49(15.19/10.36/6.02/9.92) |5.14 |11.94(13.86/9.73/16.89/11.64) |5.74 |模型路径：10.100.144.88:/home/student.unimelb.edu.au/shiquan/GraphGRU_head_pointer_multiwoz/GLMP/save/GLMP-KVR/HDD128BSZ16DR0.2L3lr0.001ENTF1-0.1149/ckpt-7 |
 |5 |14.97(20.96/14.08/11.85/7.14) |3.46 |15.93(20.35/14.24/15.79/11.56) |3.84 | |
-|6 | | | | | |
+|6 |9.36(16.27/7.14/5.78/3.41) |3.98 |7.82(12.54/5.11/12.29/3.37) |4.64 | |
 |7 |6.17(13.07/3.63/3.46/0.70) |3.43 |4.07(7.32/1.59/8.39/2.06) |3.04 |模型路径：10.100.144.71:/home/student.unimelb.edu.au/shiquan/GraphGRU_head_pointer_multiwoz/GLMP/save/GLMP-MULTIWOZ/HDD128BSZ8DR0.2L3lr0.001BLEU-3.43/ckpt-3 |
 |8 |10.90(14.79/10.21/8.96/6.08)[11.61(18.72/9.36/15.36/1.75)] |6.96[5.72] |10.67(12.82/8.44/17.05/9.23)[11.72(19.48/8.65/20.00/0.0)] |7.05[6.07] |模型路径：10.100.228.85:/home/yimeng/shiquan/GraphGRU_head_pointer_multiwoz_non_full_features/GLMP/save/GLMP-MULTIWOZ/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.1090/ckpt-9. [Suboptimal模型路径：10.100.228.85:/home/yimeng/shiquan/GraphGRU_head_pointer_multiwoz_non_full_features/GLMP/save/GLMP-MULTIWOZ/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.1161/ckpt-4] |
 |9 | | | | | |
