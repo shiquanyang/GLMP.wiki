@@ -25,7 +25,7 @@
 |4 | | | | | |
 |5 |14.97(20.96/14.08/11.85/7.14) |3.46 |15.93(20.35/14.24/15.79/11.56) |3.84 | |
 |6 | | | | | |
-|7 | | | | | |
+|7 |6.17(13.07/3.63/3.46/0.70) |3.43 |4.07(7.32/1.59/8.39/2.06) |3.04 |模型路径：10.100.144.71:/home/student.unimelb.edu.au/shiquan/GraphGRU_head_pointer_multiwoz/GLMP/save/GLMP-MULTIWOZ/HDD128BSZ8DR0.2L3lr0.001BLEU-3.43/ckpt-3 |
 |8 |10.90(14.79/10.21/8.96/6.08)[11.61(18.72/9.36/15.36/1.75)] |6.96[5.72] |10.67(12.82/8.44/17.05/9.23)[11.72(19.48/8.65/20.00/0.0)] |7.05[6.07] |模型路径：10.100.228.85:/home/yimeng/shiquan/GraphGRU_head_pointer_multiwoz_non_full_features/GLMP/save/GLMP-MULTIWOZ/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.1090/ckpt-9. [Suboptimal模型路径：10.100.228.85:/home/yimeng/shiquan/GraphGRU_head_pointer_multiwoz_non_full_features/GLMP/save/GLMP-MULTIWOZ/HDD128BSZ32DR0.2L3lr0.001ENTF1-0.1161/ckpt-4] |
 
 ## 💯DataAnalysises&Conclusions
