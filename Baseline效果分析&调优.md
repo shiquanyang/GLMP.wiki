@@ -1,1 +1,14 @@
-a
+[Home](https://github.com/yangshiquan/GLMP/wiki)
+
+## 🥇ExperimentRecords
+
+|ID|Date|Machine|ExperiementStrategy|Remarks|
+|------|------|------|------|------|
+|0|2019-11-27-04pm ~ ?|10.100.228.170|"Mem2Seq":{"input_dim":128, "hidden":128, "lr":0.001, "layer":3, "dropout":0.2, 🍎"batch_size":8🍎, "early_stop":"BLEU"}| 🍎Mem2Seq baseline (pytorch version), multiwoz2.1 dataset, first run, full_features, milestone. 🍎🍎|
+
+
+## 👍ExperimentResults
+
+|ID|DEV:ENT-F1|DEV:BLEU|TEST:ENT-F1|TEST:BLEU|Remarks|
+|------|------|------|------|------|------|
+|0 | | | | | |
