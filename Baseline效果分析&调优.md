@@ -15,6 +15,6 @@
 |ID|DEV:ENT-F1|DEV:BLEU|TEST:ENT-F1|TEST:BLEU|Remarks|
 |------|------|------|------|------|------|
 |0 |~3 |~4 |3.08(2.94/4.49/2.08/0.00) |4.99 | |
-|1 | |7.85[Suboptimal:7.04][Suboptimal2:6.91] | |6.11[Suboptimal:6.44][Suboptimal2:6.52] | |
+|1 | |7.85[Suboptimal:7.04][Suboptimal2:6.91][Suboptimal3:6.39][Suboptimal4:5.98][Suboptimal5:5.44][Suboptimal6:5.17]  | |6.11[Suboptimal:6.44][Suboptimal2:6.52][Suboptimal3:6.15][Suboptimal4:5.46][Suboptimal5:6.34][Suboptimal6:4.87] | |
 |2 | | | | | |
 |3 | | | | | |
